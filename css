@@ -1,0 +1,268 @@
+ *{
+    margin:0px;
+    font-family: arial;
+    border:border-box;
+ }
+ /* nav-bar */
+ .navbar{
+    height:60px ;
+    position: relative;
+}
+.blue-bar{
+   height: 40px;
+   width: 100%;
+   background-color: #0C4DA2;
+   position: absolute;
+   color: #ffffff;
+   font-size: 15px;
+   padding: 4px;
+   display: flex;
+   align-items: center;
+}
+.blue-bar pre{
+   margin-left: 15px;
+}
+.yellow-bar{
+   height: 37px;
+   width: 73%;
+   background-color: rgb(244, 186, 78);
+   top: 20px;
+   position:relative;
+   margin-left: 26%;
+   clip-path: polygon(5% 0,100% 0,100% 100%,0 100%);
+   color:#0C4DA2;
+}   
+.yellow-bar{
+   padding-right: 10px;
+}
+.logo{
+   height:77px ;
+   width: 289px;
+   background-image: url("ggu1.png");
+    margin-left: 50px;
+}
+.images-sc{
+   height: 500px;
+   background-image: url("ggu2.jpg");
+   background-size: cover;
+   margin-top: 10px;
+}
+.about-ggu{
+   height: 400px;
+   background-color: #0C4DA2;
+}
+.img{
+   height: 400px;
+   width: 600px;
+   background-image: url("ggu7.jpg");
+   background-size: cover;
+   margin-left:920px ;
+   margin-top: -50px;
+}
+.group{
+   position: relative;
+   height: 30px;
+   overflow: hidden;
+   color: #0C4DA2;
+}
+.group .text {
+   position: absolute;
+   margin: 5px 0;
+   width: max-content;
+   animation: slide 10s linear infinite;
+}
+@keyframes slide{
+   from{
+      margin-left: 100%;
+   }
+   to{
+      margin-left: -10%;
+   }
+}
+.header1{
+   height: 40px;
+   color: black;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.header2{
+   height: 20px;
+   color: black;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.header3{
+   height:100px ;
+}
+.cantainer{
+   height: 500px;
+   width: 100%;
+   display: flex;
+   flex-direction: row;
+   border: 2px solid white;
+   justify-content:space-evenly;
+}
+#box{
+   height: 500px;
+   width: 400px;
+   background-color:#f6f6f6;
+   border:2px solid black;
+   display: inline-block;
+   margin-left: 70px;
+}
+.inbox{
+   height: 300px;
+   width: 300px;
+   background-color: blueviolet;
+   margin-top: -50px;
+   margin-left:50px ;
+   background-size: cover;
+}
+.inin-box{
+   height: 35px;
+   width: 150px;
+   background-color:  #0C4DA2; 
+   color: white;
+   display: flex;
+   justify-content: center;
+   margin-top:220px;
+   padding-top: 10PX;
+   margin-left: 120px;
+}
+.yel-bar{
+   height: 50px;
+   width: 800px;
+   background-color: rgb(244, 186, 78);
+   clip-path: polygon(0 0,95% 0,100% 100%,5% 100%);
+   color: #0C4DA2;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-weight: 700;
+}
+.mattter{
+   height: 350px;
+   width: 600px;
+   margin-left: 30px;
+   margin-top: -10px;
+   background-color: blanchedalmond;
+}
+.cantainer{
+   flex-direction: column;
+}
+.two-lines{
+   height: 100px;
+   width: 100%;
+   color: #0E0E0E;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 20px;
+}
+.two-lines h3{
+   margin-top: -80px;
+   font-size: 20px;
+   margin-top: 9px;
+}
+.scroller-box p{
+   animation-duration: 5s;
+   animation-name: slidein;
+}
+.cantainer1 h2{
+   margin-bottom: 60px;
+}
+.scroller{
+   @keyframes slidein{
+      from{
+         margin-left:100%
+      }
+      to{
+        margin-right:100%
+      }
+   }
+}
+.header{
+   height: 800px;
+   background-color: aquamarine;
+}
+h1{
+   display: flex;
+   justify-content: center;
+}
+.header p{
+   justify-content: center;
+   display: flex;
+}
+.small-div{
+   height: 200px;
+   background-image: url("http://giet.ac.in/public/assets/images/awards.jpg");
+   background-size: cover;
+   margin-top: 25px;
+   margin-bottom: 15px;
+
+}
+.foot-panel{
+   height: 700px;
+   background-color: #0C4DA2;
+   margin-top: 25px;
+}
+.yello-bar{
+   height: 100px;
+   width: 770px;
+   background-color:rgb(244, 186, 78) ;
+   clip-path: polygon(0 0,90% 0,100% 100%,0 100%);
+}
+.yello-bar pre{
+   font-size: 16px;
+   color:#0C4DA2;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-weight: 700;
+   font-size: xx-large;
+}
+.panel1{
+   color: white;
+   display: flex;
+   justify-content:space-evenly;
+   margin-top: 30px;
+   list-style-type: none;
+}
+
+.facebook{
+   height: 60px;
+   width: 40px;
+   background-color: #3B5998;
+   position: fixed;
+   bottom: 120.5px;
+   left: 0.5px;
+   color: white;
+   display: flex;
+}
+.utube{
+   height: 60px;
+   width: 40px;
+   background-color:#ff0000 ;
+   position: fixed;
+   bottom:60.5px ;
+   left: o.5px;
+   color: white;
+   display: flex;
+}
+.insta{
+   height: 60px;
+   width: 40px;
+   background-color:#BC2A8D ;
+   position: fixed;
+   bottom: 0.5px;
+   left: 0.spx;
+   color: white;
+   display: flex;
+}
+
+
+
+
+

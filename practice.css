@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border:border-box;
+}
+.blue1{
+    height:40px ;
+    width:1500px ;
+    background-color: #0C4DA2;
+    color: white;
+    align-content: center;
+    padding-left: 20px;
+}
+.yello1{
+    height: 40px;
+    width: 980px;
+    background-color: #ffcb08;
+    margin-left: 470px;
+    clip-path: polygon(5% 0,100% 0,100% 100%,0 100%);
+    position: relative;
+    bottom:30px;
+    color: #0C4DA2;
+    align-content: center;
+    padding-left: 60px;
+}
+.logo_bar{
+    height: 70px;
+    width: 100%;
+}
+.logo{
+    height: 80px;
+    width: 300px;
+    background-image: url(https://webmaster.giet.ac.in/public/storage/system/vItRLYcoIIZZZWMtH9pBC4QTa6onjISFpq5DiZGu.png);
+    background-size: cover;
+    position: relative;
+    bottom: 20px;
+    left: 60px;
+}
+.ops{
+    font-size: 11px;
+    position: relative;
+    left: 400px;
+    top: 30px;
+}
+.img{
+    background-image: url(https://webmaster.giet.ac.in/public/storage/user_storage/1/slide-2.jpg);
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+}
+.about{
+    height: 400px;
+    width: 100%;
+    background-color: #0C4DA2;
+ }
+.yello2{
+    height: 60px;
+    width: 700px;
+    clip-path: polygon(0 0,95% 0,100% 100%,5% 100%);
+    background-color: #ffcb08;
+    color: #0C4DA2;
+    align-content: center;
+    padding-left: 80px;
+    font-size: 30px;
+}
+.img1{
+    background-image: url(https://giet.ac.in/public/assets/images/devices.jpg);
+    height: 400px;
+    width: 600px;
+    background-size: cover;
+    margin-left: 910px;
+    position:relative;
+    top:-60px;
+}
+.matter{
+    height: 300px;
+    width: 700px;
+    position:relative;
+    top:-350px;
+    left: 80px;
+    color: whitesmoke;
+    line-height: 1.3em;
+}
+.line{
+    height: 100px;
+    align-content: center;
+    text-align: center;
+}
+.group{
+    height: 20px;
+    overflow: hidden;
+    color: #0C4DA2;
+    font-size: large;
+}
+.text{
+    animation: slidein 24s linear infinite;
+}
+@keyframes slidein {
+    from{
+        margin-left:100%
+    }
+    to{
+       margin-right:0%
+    }
+}
+.header{
+    height: 40px;
+    text-align: center;
+    position: relative;
+    top: 50px;
+}
+.sub_header{
+    height: 30px;
+    text-align: center;
+    position: relative;
+    top: 50px;
+}
+.cantainer{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    border: 2px solid white;
+    justify-content:space-evenly;
+    position: relative;
+    top: 100px;
+}
+#box{
+    height: 500px;
+    width: 400px;
+    background-color:#f6f6f6;
+    border:2px solid black;
+    display: inline-block;
+    margin-left: 70px;
+    text-align: center;
+}
+ .inbox{
+    height: 300px;
+    width: 300px;
+    margin-top: -50px;
+    margin-left:50px ;
+    border: 2px solid black;
+    background-size: cover;
+ }
+ .inin-box{
+    height: 35px;
+    width: 150px;
+    background-color:  #0C4DA2; 
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top:220px;
+    padding-top: 10PX;
+    margin-left: 120px;
+ }
+
+
+
+ 
